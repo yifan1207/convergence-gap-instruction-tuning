@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper."
+title: "The Convergence Gap: Instruction-Tuned Language Models Stabilize Later in the Forward Pass"
+authors:
+  - name: "Anonymous authors"
+date-released: "2026-05-07"
+version: "neurips2026-submission"
+license: "MIT"

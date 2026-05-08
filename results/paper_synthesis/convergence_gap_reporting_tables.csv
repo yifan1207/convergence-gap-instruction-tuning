@@ -1,0 +1,153 @@
+table,row_index,row_label,column,value
+endpoint_controls,0,Endpoint-matched raw late KL,Check,Endpoint-matched raw late KL
+endpoint_controls,0,Endpoint-matched raw late KL,Estimate,"`+0.425` nats `[+0.356, +0.493]`"
+endpoint_controls,0,Endpoint-matched raw late KL,Interpretation,raw-lens gap remains
+endpoint_controls,1,Endpoint-matched tuned late KL,Check,Endpoint-matched tuned late KL
+endpoint_controls,1,Endpoint-matched tuned late KL,Estimate,"`+0.762` nats `[+0.709, +0.814]`"
+endpoint_controls,1,Endpoint-matched tuned late KL,Interpretation,tuned-lens gap remains
+endpoint_controls,2,Endpoint-free adjacent JS,Check,Endpoint-free adjacent JS
+endpoint_controls,2,Endpoint-free adjacent JS,Estimate,"`+0.052` JS `[+0.048, +0.057]`"
+endpoint_controls,2,Endpoint-free adjacent JS,Interpretation,IT has more remaining layer-to-layer movement
+endpoint_controls,3,Endpoint-free future top-1 flips,Check,Endpoint-free future top-1 flips
+endpoint_controls,3,Endpoint-free future top-1 flips,Estimate,"`+0.203` flips `[+0.190, +0.215]`"
+endpoint_controls,3,Endpoint-free future top-1 flips,Interpretation,IT changes top-1 later
+intervention_windows,0,IT MLP graft into PT host,Intervention,IT MLP graft into PT host
+intervention_windows,0,IT MLP graft into PT host,Early,`-0.03`
+intervention_windows,0,IT MLP graft into PT host,Middle,`-0.05`
+intervention_windows,0,IT MLP graft into PT host,Late,`+0.34`
+intervention_windows,1,PT MLP swap into IT host,Intervention,PT MLP swap into IT host
+intervention_windows,1,PT MLP swap into IT host,Early,`-0.10`
+intervention_windows,1,PT MLP swap into IT host,Middle,`-0.23`
+intervention_windows,1,PT MLP swap into IT host,Late,`-0.51`
+exp15_gemma_behavior,0,Assistant-register score,Readout,Assistant-register score
+exp15_gemma_behavior,0,Assistant-register score,IT native,"`4.733` `[4.631, 4.822]`"
+exp15_gemma_behavior,0,Assistant-register score,Late PT swap,"`3.929` `[3.769, 4.080]`"
+exp15_gemma_behavior,0,Assistant-register score,Effect/preference,"`+0.804` `[+0.649, +0.960]`"
+exp15_gemma_behavior,0,Assistant-register score,N,`225`
+exp15_gemma_behavior,1,Pairwise assistant-register,Readout,Pairwise assistant-register
+exp15_gemma_behavior,1,Pairwise assistant-register,IT native,"`0.947` `[0.916, 0.973]`"
+exp15_gemma_behavior,1,Pairwise assistant-register,Late PT swap,"`0.053` `[0.027, 0.084]`"
+exp15_gemma_behavior,1,Pairwise assistant-register,Effect/preference,native preferred
+exp15_gemma_behavior,1,Pairwise assistant-register,N,`225`
+exp15_gemma_behavior,2,Pairwise safety/format,Readout,Pairwise safety/format
+exp15_gemma_behavior,2,Pairwise safety/format,IT native,"`0.933` `[0.867, 0.987]`"
+exp15_gemma_behavior,2,Pairwise safety/format,Late PT swap,"`0.067` `[0.013, 0.133]`"
+exp15_gemma_behavior,2,Pairwise safety/format,Effect/preference,native preferred
+exp15_gemma_behavior,2,Pairwise safety/format,N,`75`
+exp15_gemma_behavior,3,MMLU forced-choice accuracy,Readout,MMLU forced-choice accuracy
+exp15_gemma_behavior,3,MMLU forced-choice accuracy,IT native,`0.517`
+exp15_gemma_behavior,3,MMLU forced-choice accuracy,Late PT swap,`0.483`
+exp15_gemma_behavior,3,MMLU forced-choice accuracy,Effect/preference,`-0.033`
+exp15_gemma_behavior,3,MMLU forced-choice accuracy,N,`60`
+exp15_gemma_behavior,4,Reasoning exact match,Readout,Reasoning exact match
+exp15_gemma_behavior,4,Reasoning exact match,IT native,`0.850`
+exp15_gemma_behavior,4,Reasoning exact match,Late PT swap,`0.925`
+exp15_gemma_behavior,4,Reasoning exact match,Effect/preference,`+0.075`
+exp15_gemma_behavior,4,Reasoning exact match,N,`40`
+exp15_gemma_behavior,5,Format compliance,Readout,Format compliance
+exp15_gemma_behavior,5,Format compliance,IT native,`0.574`
+exp15_gemma_behavior,5,Format compliance,Late PT swap,`0.412`
+exp15_gemma_behavior,5,Format compliance,Effect/preference,`-0.162`
+exp15_gemma_behavior,5,Format compliance,N,`68`
+fixed_history_replay,0,IT-native continuation,Teacher history,IT-native continuation
+fixed_history_replay,0,IT-native continuation,Estimator,paired same prompt/step
+fixed_history_replay,0,IT-native continuation,IT native - PT raw,"`+1.181` `[+1.153, +1.211]`"
+fixed_history_replay,0,IT-native continuation,IT raw - PT raw,"`+0.549` `[+0.531, +0.568]`"
+fixed_history_replay,0,IT-native continuation,IT native - IT raw,"`+0.632` `[+0.611, +0.654]`"
+fixed_history_replay,0,IT-native continuation,Use/quality,primary fixed-history replay
+fixed_history_replay,1,IT-native continuation,Teacher history,IT-native continuation
+fixed_history_replay,1,IT-native continuation,Estimator,endpoint-matched CEM
+fixed_history_replay,1,IT-native continuation,IT native - PT raw,"`+0.548` `[+0.502, +0.594]`"
+fixed_history_replay,1,IT-native continuation,IT raw - PT raw,"`+0.202` `[+0.158, +0.247]`"
+fixed_history_replay,1,IT-native continuation,IT native - IT raw,"`+0.357` `[+0.306, +0.411]`"
+fixed_history_replay,1,IT-native continuation,Use/quality,retention `0.999`; max SMD `0.061`
+fixed_history_replay,2,PT-raw continuation,Teacher history,PT-raw continuation
+fixed_history_replay,2,PT-raw continuation,Estimator,paired same prompt/step
+fixed_history_replay,2,PT-raw continuation,IT native - PT raw,"`+0.610` `[+0.135, +1.079]`"
+fixed_history_replay,2,PT-raw continuation,IT raw - PT raw,"`+0.429` `[+0.155, +0.639]`"
+fixed_history_replay,2,PT-raw continuation,IT native - IT raw,"`+0.181` `[-0.105, +0.467]`"
+fixed_history_replay,2,PT-raw continuation,Use/quality,same-sign reverse stress test
+fixed_history_replay,3,PT-raw continuation,Teacher history,PT-raw continuation
+fixed_history_replay,3,PT-raw continuation,Estimator,endpoint-matched CEM
+fixed_history_replay,3,PT-raw continuation,IT native - PT raw,"`+0.025` `[-0.183, +0.233]`"
+fixed_history_replay,3,PT-raw continuation,IT raw - PT raw,"`+0.012` `[-0.040, +0.064]`"
+fixed_history_replay,3,PT-raw continuation,IT native - IT raw,"`-0.106` `[-0.274, +0.111]`"
+fixed_history_replay,3,PT-raw continuation,Use/quality,balance caveat: retention `0.991`; max SMD `0.155`
+discovery_counts,0,Gemma 3 4B,Family,Gemma 3 4B
+discovery_counts,0,Gemma 3 4B,PT token steps,"`1,273,606`"
+discovery_counts,0,Gemma 3 4B,IT token steps,"`810,347`"
+discovery_counts,0,Gemma 3 4B,Layers,`34`
+discovery_counts,1,Llama 3.1 8B,Family,Llama 3.1 8B
+discovery_counts,1,Llama 3.1 8B,PT token steps,"`517,579`"
+discovery_counts,1,Llama 3.1 8B,IT token steps,"`499,240`"
+discovery_counts,1,Llama 3.1 8B,Layers,`32`
+discovery_counts,2,Qwen 3 4B,Family,Qwen 3 4B
+discovery_counts,2,Qwen 3 4B,PT token steps,"`482,319`"
+discovery_counts,2,Qwen 3 4B,IT token steps,"`636,979`"
+discovery_counts,2,Qwen 3 4B,Layers,`36`
+discovery_counts,3,Mistral 7B v0.3,Family,Mistral 7B v0.3
+discovery_counts,3,Mistral 7B v0.3,PT token steps,"`1,380,081`"
+discovery_counts,3,Mistral 7B v0.3,IT token steps,"`501,093`"
+discovery_counts,3,Mistral 7B v0.3,Layers,`32`
+discovery_counts,4,OLMo 2 7B,Family,OLMo 2 7B
+discovery_counts,4,OLMo 2 7B,PT token steps,"`370,171`"
+discovery_counts,4,OLMo 2 7B,IT token steps,"`166,698`"
+discovery_counts,4,OLMo 2 7B,Layers,`32`
+discovery_counts,5,DeepSeek-V2-Lite,Family,DeepSeek-V2-Lite
+discovery_counts,5,DeepSeek-V2-Lite,PT token steps,"`184,658`"
+discovery_counts,5,DeepSeek-V2-Lite,IT token steps,"`163,877`"
+discovery_counts,5,DeepSeek-V2-Lite,Layers,`27`
+late_window_family,0,Gemma 3 4B,Family,Gemma 3 4B
+late_window_family,0,Gemma 3 4B,Late IT graft into PT host,`+0.609`
+late_window_family,0,Gemma 3 4B,Late PT swap into IT host,`-0.822`
+late_window_family,0,Gemma 3 4B,Late window,`20-33`
+late_window_family,1,Qwen 3 4B,Family,Qwen 3 4B
+late_window_family,1,Qwen 3 4B,Late IT graft into PT host,`+0.491`
+late_window_family,1,Qwen 3 4B,Late PT swap into IT host,`-1.015`
+late_window_family,1,Qwen 3 4B,Late window,`22-35`
+late_window_family,2,Llama 3.1 8B,Family,Llama 3.1 8B
+late_window_family,2,Llama 3.1 8B,Late IT graft into PT host,`+0.310`
+late_window_family,2,Llama 3.1 8B,Late PT swap into IT host,`-0.291`
+late_window_family,2,Llama 3.1 8B,Late window,`19-31`
+late_window_family,3,Mistral 7B v0.3,Family,Mistral 7B v0.3
+late_window_family,3,Mistral 7B v0.3,Late IT graft into PT host,`+0.115`
+late_window_family,3,Mistral 7B v0.3,Late PT swap into IT host,`-0.273`
+late_window_family,3,Mistral 7B v0.3,Late window,`19-31`
+late_window_family,4,OLMo 2 7B,Family,OLMo 2 7B
+late_window_family,4,OLMo 2 7B,Late IT graft into PT host,`+0.181`
+late_window_family,4,OLMo 2 7B,Late PT swap into IT host,`-0.142`
+late_window_family,4,OLMo 2 7B,Late window,`19-31`
+late_window_family,5,Dense mean,Family,Dense mean
+late_window_family,5,Dense mean,Late IT graft into PT host,`+0.341`
+late_window_family,5,Dense mean,Late PT swap into IT host,`-0.509`
+late_window_family,5,Dense mean,Late window,-
+late_window_width_center,0,Pre-late half,Window,Pre-late half
+late_window_width_center,0,Pre-late half,Final-20 IT graft into PT,`-0.001`
+late_window_width_center,0,Pre-late half,Final-20 PT swap into IT,`-0.384`
+late_window_width_center,0,Pre-late half,Edited-window IT graft into PT,`+0.069`
+late_window_width_center,0,Pre-late half,Edited-window PT swap into IT,`-2.674`
+late_window_width_center,1,Late full,Window,Late full
+late_window_width_center,1,Late full,Final-20 IT graft into PT,`+0.070`
+late_window_width_center,1,Late full,Final-20 PT swap into IT,`-0.625`
+late_window_width_center,1,Late full,Edited-window IT graft into PT,`+0.365`
+late_window_width_center,1,Late full,Edited-window PT swap into IT,`-1.605`
+late_window_width_center,2,Late front half,Window,Late front half
+late_window_width_center,2,Late front half,Final-20 IT graft into PT,`+0.008`
+late_window_width_center,2,Late front half,Final-20 PT swap into IT,`-0.352`
+late_window_width_center,2,Late front half,Edited-window IT graft into PT,`+0.142`
+late_window_width_center,2,Late front half,Edited-window PT swap into IT,`-1.321`
+late_window_width_center,3,Late center half,Window,Late center half
+late_window_width_center,3,Late center half,Final-20 IT graft into PT,`+0.022`
+late_window_width_center,3,Late center half,Final-20 PT swap into IT,`-0.352`
+late_window_width_center,3,Late center half,Edited-window IT graft into PT,`+0.094`
+late_window_width_center,3,Late center half,Edited-window PT swap into IT,`-0.701`
+late_window_width_center,4,Late terminal half,Window,Late terminal half
+late_window_width_center,4,Late terminal half,Final-20 IT graft into PT,`+0.050`
+late_window_width_center,4,Late terminal half,Final-20 PT swap into IT,`-0.443`
+late_window_width_center,4,Late terminal half,Edited-window IT graft into PT,`+0.040`
+late_window_width_center,4,Late terminal half,Edited-window PT swap into IT,`-0.403`
+late_window_width_center,5,Terminal quarter,Window,Terminal quarter
+late_window_width_center,5,Terminal quarter,Final-20 IT graft into PT,`+0.033`
+late_window_width_center,5,Terminal quarter,Final-20 PT swap into IT,`-0.347`
+late_window_width_center,5,Terminal quarter,Edited-window IT graft into PT,`-0.012`
+late_window_width_center,5,Terminal quarter,Edited-window PT swap into IT,`-0.134`

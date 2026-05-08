@@ -1,0 +1,42 @@
+\documentclass{article}
+\usepackage[main]{neurips_2026}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{calc}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{textcomp}
+\usepackage{upquote}
+\usepackage{enumitem}
+\usepackage{etoolbox}
+\setlist{nosep,leftmargin=*}
+\setlength{\LTleft}{\fill}
+\setlength{\LTright}{\fill}
+\newcounter{none}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\AtBeginEnvironment{longtable}{\scriptsize}
+\title{The Convergence Gap: Instruction-Tuned Language Models Stabilize Later in the Forward Pass}
+\author{Anonymous authors\\NeurIPS 2026 Submission}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Final outputs hide when a checkpoint commits to its next-token prediction. We introduce the convergence gap, a model-diffing diagnostic that decodes each layer's next-token distribution and measures its distance to the model's own final distribution. Across six paired pretrained and instruction-tuned checkpoints in native prompting regimes, instruction-tuned checkpoints remain farther from their final predictions later into the stack. The effect persists under endpoint-matched raw and tuned readouts, endpoint-free same-history checks, and fixed-history template replay. Matched-prefix interventions identify late MLP windows as the largest tested leverage point: late IT grafts into PT hosts increase late KL by +0.34 nats, while PT-late swaps into IT hosts reduce it by -0.51 nats; matched random late perturbations give only +0.003 versus +0.327 for the true late graft. A preselected Gemma case study provides behavior-facing plausibility for the same late swap, without serving as a benchmark claim. These results identify a robust prediction-dynamics signature of post-training: released instruction-following checkpoints tend to settle later, and late MLP computation is the strongest tested bidirectional handle on that delay under matched histories.
+\end{abstract}
+
+\input{body.tex}
+
+\clearpage
+\input{checklist_filled.tex}
+\end{document}

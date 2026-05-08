@@ -1,0 +1,31 @@
+{
+  "claim_groups": {
+    "convergence_gap": [
+      "results/exp09_cross_model_observational_replication",
+      "results/paper_synthesis/convergence_gap_reporting_tables.json",
+      "results/paper_synthesis/exp22_endpoint_deconfounded_table.csv",
+      "results/paper_synthesis/exp22_fixed_history_template_audit.json",
+      "results/paper_synthesis/exp22_fixed_history_pt_teacher_audit.json"
+    ],
+    "cpu_checks": [
+      "scripts/reproduce/check_convergence_gap_claims.py",
+      "scripts/reproduce/reproduce_convergence_gap_minimal.sh"
+    ],
+    "gemma_behavior_case_study": [
+      "results/paper_synthesis/exp15_gemma_behavior_case_study.json",
+      "results/paper_synthesis/exp15_gemma_behavior_case_study.csv"
+    ],
+    "matched_prefix_localization": [
+      "results/exp11_matched_prefix_mlp_graft",
+      "results/exp14_symmetric_matched_prefix_causality",
+      "results/exp19_late_mlp_specificity_controls"
+    ]
+  },
+  "notes": {
+    "minimal_reproduction": "Run the CPU claim checker from this supplement root; it uses bundled summaries only.",
+    "optional_reruns": "Analysis and remote multi-GPU scripts are included for audit provenance and require the full repository environment, model access, and multi-GPU hardware."
+  },
+  "optional_full_repo_scripts": "Bundled scripts/analysis and scripts/run entrypoints document provenance but are not the minimal reproduction path.",
+  "pdf": "paper/neurips2026_main.pdf",
+  "supplement_root": "."
+}

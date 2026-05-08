@@ -1,6 +1,6 @@
 # The Convergence Gap: Instruction-Tuned Language Models Stabilize Later in the Forward Pass
 
-**Anonymous authors** | NeurIPS 2026 Submission
+**Anonymous authors** | Paper artifact release
 
 ---
 
@@ -295,7 +295,7 @@ The Gemma behavioral case study reuses the same matched-prefix intervention fami
 
 ## Appendix D: Reproducibility and Artifact Map
 
-We provide a CPU-only reviewer artifact bundle that regenerates the quoted paper numbers from committed JSON/CSV summaries. Full raw intervention reruns require multi-GPU hardware and are optional for audit.
+We provide a CPU-only artifact bundle that regenerates the quoted paper numbers from committed JSON/CSV summaries. Full raw intervention reruns require multi-GPU hardware and are optional for audit.
 
 | Claim group | Checker/artifacts |
 |---|---|

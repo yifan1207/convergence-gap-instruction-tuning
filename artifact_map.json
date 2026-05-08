@@ -22,10 +22,10 @@
     ]
   },
   "notes": {
-    "minimal_reproduction": "Run the CPU claim checker from this supplement root; it uses bundled summaries only.",
+    "minimal_reproduction": "Run the CPU claim checker from this repository root; it uses bundled summaries only.",
     "optional_reruns": "Analysis and remote multi-GPU scripts are included for audit provenance and require the full repository environment, model access, and multi-GPU hardware."
   },
   "optional_full_repo_scripts": "Bundled scripts/analysis and scripts/run entrypoints document provenance but are not the minimal reproduction path.",
-  "pdf": "paper/neurips2026_main.pdf",
-  "supplement_root": "."
+  "pdf": "paper/paper.pdf",
+  "repository_root": "."
 }

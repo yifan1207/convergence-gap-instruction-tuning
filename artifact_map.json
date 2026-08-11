@@ -1,4 +1,9 @@
 {
+  "paper": {
+    "title": "The Convergence Gap: Instruction-Tuned Language Models Stabilize Later in the Forward Pass",
+    "author": "Yifan Zhou",
+    "pdf": "paper/paper.pdf"
+  },
   "claim_groups": {
     "convergence_gap": [
       "results/exp09_cross_model_observational_replication",

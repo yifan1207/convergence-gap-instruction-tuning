@@ -1,6 +1,6 @@
 # The Convergence Gap: Instruction-Tuned Language Models Stabilize Later in the Forward Pass
 
-**Anonymous authors** | Paper artifact release
+**Yifan Zhou** | University of California, Los Angeles | `yifanz1207@gmail.com`
 
 ---
 
